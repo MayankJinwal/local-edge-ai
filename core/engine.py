@@ -8,7 +8,7 @@ class LocalEngine:
         payload = {"model":self.model,"messages": messages,"stream":False}
 
         try:
-            response = requests.post(self.base_url,json = payload,timeout=30)
+            response = requests.post(self.base_url,json = payload,timeout=120)
             response.raise_for_status()
             data = response.json()
             return data.get("message", {}).get("content", "").strip()

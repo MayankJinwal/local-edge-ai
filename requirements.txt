@@ -1,5 +1,9 @@
 certifi==2026.11.20
 charset-normalizer==3.5.3
+click==8.5.1
+duckduckgo_search==8.1.1
 idna==3.21
+lxml==6.2.1
+primp==2.0.2
 requests==2.34.2
 urllib3==2.8.0
