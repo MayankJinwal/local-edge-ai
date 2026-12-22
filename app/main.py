@@ -11,6 +11,10 @@ while True:
     user_input = input("You: ").strip()
     if user_input.lower() in ("exit", "quit"):
         break
+    if user_input.lower() == "/clear":
+        memory.clear_history()
+        print("Memory cleared.\n")
+        continue
     if user_input.startswith("/search "):
         query = user_input[8:].strip()
         print("Searching...")
